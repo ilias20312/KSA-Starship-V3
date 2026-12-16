@@ -1,4 +1,4 @@
-STARSHIP V3    /    0.6.140    •    Quick guide
+STARSHIP V3    /    0.6.140-r2    •    Quick guide
 Windows 10/11 x64   •   Kitten Space Agency 2026.11.25.5949
 
 INSTALL
@@ -39,5 +39,11 @@ shortcut and %LOCALAPPDATA%\StarshipV3\Launcher. Previous files are backed
 up in StarshipV3-backups under the game profile. Preserve later edits to
 other mods when restoring.
 
-MIT mod code. Model by Clarence365 under CC BY 4.0. See THIRD-PARTY-NOTICES.md.
+Under the Starship V3 Attribution License, public projects, videos, streams
+and screenshots featuring the mod must credit the author. A caption,
+description or credits entry is enough. Use this line or equivalent wording.
+
+Starship V3 for KSA by @ilias20312
+
+See LICENSE for full terms. Model by Clarence365 under CC BY 4.0. See THIRD-PARTY-NOTICES.md.
 Unofficial fan project. Share the complete ZIP with all license files.
