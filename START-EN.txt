@@ -1,0 +1,43 @@
+STARSHIP V3    /    0.6.140    •    Quick guide
+Windows 10/11 x64   •   Kitten Space Agency 2026.11.25.5949
+
+INSTALL
+
+1. Close KSA. Right-click the ZIP and choose Extract All.
+2. Run Setup.exe. Check that your game folder contains KSA.dll. Review the
+   included .NET license and accept it if you agree. Choose Install.
+3. Launch KSA. Always use the “KSA - Starship V3” desktop shortcut after
+   setup. The regular game launcher skips the flight controls. You can
+   remove the extracted folder once installation succeeds.
+
+FIRST LAUNCH
+
+Select Solar System and Sandbox. In Starship V3 flight systems, use Quick
+start to place a stack on an empty LC-39A pad. The tower appears automatically.
+Full Stack and Launch orbital mission fly 14 orbits before returning.
+Suborbital and Launch suborbital mission target an Indian Ocean splashdown.
+Both boosters return to the tower. Engines stay off until you launch.
+
+File > Launch Existing Vehicle also offers Ship, Ship-Landing, Booster
+(fully fueled) and Booster-Landing. Use HUD to restore hidden panels.
+Starship telemetry shows the next event and estimated time. Switching stages
+keeps both autopilots active. In orbit, Warp to deorbit burn advances to
+the approach to ignition. Use Stop time warp or change speed to cancel.
+Use 1x on final approach. Guidance is experimental and catches can fail.
+
+HELP AND REMOVAL
+
+Only the listed KSA build is supported. If the panel is missing, close KSA,
+verify the game version and use the desktop shortcut. Setup is unsigned.
+Use trusted copies only. The game is required separately.
+
+To disable, close KSA. In Documents\My Games\Kitten Space Agency open
+manifest.toml and set enabled = false only for the StarshipV3 entry.
+To remove it, back up any modifications, then remove mods\StarshipV3 and
+the six supplied StarshipV3 craft under Vehicles. Remove the desktop
+shortcut and %LOCALAPPDATA%\StarshipV3\Launcher. Previous files are backed
+up in StarshipV3-backups under the game profile. Preserve later edits to
+other mods when restoring.
+
+MIT mod code. Model by Clarence365 under CC BY 4.0. See THIRD-PARTY-NOTICES.md.
+Unofficial fan project. Share the complete ZIP with all license files.

@@ -1,0 +1,46 @@
+STARSHIP V3    /    0.6.140    •    Kurzanleitung
+Windows 10/11 x64   •   Kitten Space Agency 2026.11.25.5949
+
+INSTALLIEREN
+
+1. KSA schließen. ZIP per Rechtsklick → Alle extrahieren entpacken.
+2. Setup.exe öffnen und den KSA-Spielordner prüfen. Dort liegt KSA.dll.
+   Die .NET-Lizenz lesen, bei Zustimmung bestätigen und Installieren wählen.
+3. KSA starten. Später immer „KSA - Starship V3“ auf dem Desktop nutzen.
+   Der normale Spielstarter lädt die Flugsteuerung nicht. Nach erfolgreicher
+   Installation kann der entpackte Ordner entfernt werden.
+
+ERSTER START
+
+Solar System und Sandbox auswählen. Im Fenster Starship V3 flight systems
+unter Quick start eine Rakete auf die freie Rampe LC-39A stellen.
+Der Turm erscheint automatisch. Die Triebwerke bleiben bis zum Start aus.
+Full Stack und Launch orbital mission ergeben den Flug mit 14 Umläufen.
+Suborbital und Launch suborbital mission ergeben den Flug mit Wasserung
+im Indischen Ozean. Der Booster kehrt in beiden Fällen zum Turm zurück.
+
+Unter File > Launch Existing Vehicle stehen auch Ship, Ship-Landing,
+Booster (vollgetankt) und Booster-Landing bereit. Die Fenster lassen sich
+im HUD-Menü einblenden. Starship telemetry zeigt den nächsten Flugschritt,
+die geschätzte Zeit und die Auswahl der Stufe. Beide Autopiloten bleiben
+aktiv. Im Orbit spult Warp to deorbit burn bis kurz vor die Zündung vor.
+Stop time warp oder eine manuelle Tempoänderung beendet das Vorspulen.
+Beim Endanflug 1x verwenden. Die Flugsteuerung bleibt experimentell.
+
+HILFE UND ENTFERNEN
+
+Nur der angegebene KSA-Build wird unterstützt. Bei Problemen KSA schließen,
+Spielversion und Desktopstarter prüfen. Dieses Setup ist nicht signiert.
+Nur vertrauenswürdige Kopien verwenden. Kein zusätzliches Spiel enthalten.
+
+Zum Deaktivieren KSA schließen und in Dokumente\My Games\Kitten Space Agency
+in manifest.toml nur beim Eintrag StarshipV3 „enabled = false“ setzen.
+Zum Entfernen dort mods\StarshipV3 und die sechs mitgelieferten StarshipV3-
+Ordner unter Vehicles nach Sicherung eigener Änderungen entfernen. Dazu den
+Desktopstarter und %LOCALAPPDATA%\StarshipV3\Launcher entfernen.
+Frühere Dateien liegen unter StarshipV3-backups im KSA-Dokumenteordner.
+Beim Wiederherstellen spätere Änderungen anderer Mods behalten.
+
+Mod-Code MIT. Modell von Clarence365 unter CC BY 4.0. Lizenzangaben in
+THIRD-PARTY-NOTICES.md. Inoffizielles Fanprojekt. Weitergabe als vollständige
+ZIP mit Lizenztexten. Spiel separat erforderlich.
