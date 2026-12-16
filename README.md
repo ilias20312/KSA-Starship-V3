@@ -2,7 +2,7 @@
 
 Fly Starship and Super Heavy from LC-39A. After stage separation, switch between the two vehicles to follow the booster back to the tower or stay with the ship. Both flight computers keep working while you switch views.
 
-**[Download the Windows release](../../releases/latest)** · [Deutsche Anleitung](START-DE.txt) · [English guide](START-EN.txt)
+**[Download the Windows release](https://github.com/ilias20312/KSA-Starship-V3/releases/latest)** · [Deutsche Anleitung](START-DE.txt) · [English guide](START-EN.txt)
 
 ## First flight
 
@@ -25,6 +25,14 @@ The telemetry panel shows live engine status, altitude, mission time and the nex
 
 [Read the flight test results](FLIGHT-VALIDATION-5949.md) for measured burn times and contact loads. When reporting a missed catch, include the KSA build, flight profile, warp speed and a screenshot of the telemetry.
 
+## How to credit the mod
+
+If you publish a project, mod pack, video, stream or screenshot featuring this mod, please include this line or equivalent wording in the credits, description or caption.
+
+> Starship V3 for KSA by @ilias20312
+
+No watermark is needed. Private play needs no public credit. This is a condition of the [Starship V3 Attribution License](LICENSE) starting with **v0.6.140-r2**. The original v0.6.140 release remains available under its original terms.
+
 ## Credits
 
-Unofficial fan project. The ship and booster use Clarence365’s Starship Block 3 model under CC BY 4.0. The tower is a separate model built for this mod. See [credits and third-party licenses](THIRD-PARTY-NOTICES.md). The mod code is [MIT licensed](LICENSE) and available as a separate source archive on the release page.
+Unofficial fan project. The ship and booster use Clarence365’s Starship Block 3 model under CC BY 4.0. The tower is a separate model built for this mod. See [credits and third-party licenses](THIRD-PARTY-NOTICES.md). The mod code is available as a separate source archive on the release page.
