@@ -1,4 +1,4 @@
-STARSHIP V3    /    0.6.140    •    Kurzanleitung
+STARSHIP V3    /    0.6.140-r2    •    Kurzanleitung
 Windows 10/11 x64   •   Kitten Space Agency 2026.11.25.5949
 
 INSTALLIEREN
@@ -41,6 +41,12 @@ Desktopstarter und %LOCALAPPDATA%\StarshipV3\Launcher entfernen.
 Frühere Dateien liegen unter StarshipV3-backups im KSA-Dokumenteordner.
 Beim Wiederherstellen spätere Änderungen anderer Mods behalten.
 
-Mod-Code MIT. Modell von Clarence365 unter CC BY 4.0. Lizenzangaben in
+Die Starship V3 Attribution License verlangt bei öffentlichen Projekten,
+Videos, Streams und Screenshots mit der Mod eine Namensnennung. Eine
+Bildunterschrift, Beschreibung oder ein Eintrag im Abspann genügt.
+
+Starship V3 für KSA von @ilias20312
+
+Den vollständigen Lizenztext findest du in LICENSE. Modell von Clarence365 unter CC BY 4.0. Lizenzangaben in
 THIRD-PARTY-NOTICES.md. Inoffizielles Fanprojekt. Weitergabe als vollständige
 ZIP mit Lizenztexten. Spiel separat erforderlich.
