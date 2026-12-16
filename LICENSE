@@ -1,16 +1,41 @@
-MIT License
+Starship V3 Attribution License 1.0
 
-Copyright (c) 2026 StarshipV3 contributors
+Copyright (c) 2026 ilias20312 and StarshipV3 contributors
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This license covers the original Starship V3 mod code, documentation and
+original tower artwork supplied under these terms ("the Mod"). It applies
+starting with the v0.6.140-r2 distribution. It does not change permissions
+already granted for earlier copies.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+You may use, copy, modify, publish, distribute, sublicense and sell the Mod,
+and create and share media featuring it, free of charge, subject to these
+conditions.
+
+1. Keep this license and the copyright notice with any copy or substantial
+   portion of the Mod that you distribute, including modified versions.
+
+2. If you publicly share a project that incorporates the Mod or a substantial
+   part of it, including a fork, port, adaptation or mod pack, give visible
+   credit in the project description, README, credits or equivalent location.
+
+3. If you publicly share a video, livestream, screenshot or other media
+   featuring the Mod or a modified version, give credit with each publication.
+   A description, caption, on-screen credit or accompanying post is sufficient.
+   For a livestream, a visible stream description or credits panel is enough.
+   No permanent overlay or watermark is required.
+
+Use this credit line or equivalent wording naming both the Mod and author:
+
+    Starship V3 for KSA by @ilias20312
+
+A link to https://github.com/ilias20312/KSA-Starship-V3 is welcome but optional.
+Private play and private recordings require no public credit. Credit does
+not imply endorsement.
+
+Third-party materials, including Clarence365's model, StarMap, Harmony and
+the runtime, remain under their own terms. See THIRD-PARTY-NOTICES.md.
+This license does not restrict rights you have independently of this grant,
+including applicable copyright exceptions and limitations.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
@@ -19,6 +44,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-This license applies to original project code. The adapted model, bundled
-loader, runtime and dependencies retain their licenses; see THIRD-PARTY-NOTICES.md.
